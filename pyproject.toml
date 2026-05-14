@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "review-swarm"
+version = "0.1.0"
+description = "Run parallel LLM review swarms over local files and collect Markdown critiques."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "Daniel Chen", email = "daniel@create.xyz" },
+]
+keywords = ["llm", "review", "cli", "openai", "anthropic", "gemini"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Text Processing",
+]
+
+[project.scripts]
+review-swarm = "review_swarm.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["review_swarm"]
