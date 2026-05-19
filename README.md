@@ -18,6 +18,16 @@ It is useful when you want independent critiques instead of one long chat:
 pipx install git+https://github.com/danielchen0/review-swarm.git
 ```
 
+From a clone, `install.py` will pick the best available installer (`uv`,
+`pipx`, or `pip --user`) on macOS, Linux, and Windows:
+
+```bash
+git clone git@github.com:danielchen0/review-swarm.git
+cd review-swarm
+python3 install.py            # global install
+python3 install.py --uninstall
+```
+
 For local development:
 
 ```bash
